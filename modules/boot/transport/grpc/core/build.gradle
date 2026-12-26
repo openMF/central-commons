@@ -5,7 +5,7 @@ plugins {
 description = "Mifos Initiative - Commons - Boot - Transfer - GRPC - Core"
 
 dependencies {
-    api project(":mifos-commons-boot-core")
+    api project(":central-commons-boot-core")
     api "org.springframework.boot:spring-boot-starter"
     // TODO: finish this!
 }

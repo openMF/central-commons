@@ -6,5 +6,5 @@ description = "Mifos Initiative - Commons - Boot - Application"
 
 dependencies {
     implementation "org.springframework.boot:spring-boot-starter"
-    implementation project(":mifos-commons-boot-core")
+    implementation project(":central-commons-boot-core")
 }

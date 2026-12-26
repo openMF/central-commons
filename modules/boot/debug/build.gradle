@@ -5,7 +5,7 @@ plugins {
 description = "Mifos Initiative - Commons - Boot - Debug"
 
 dependencies {
-    api project(":mifos-commons-boot-core")
+    api project(":central-commons-boot-core")
     compileOnly "org.springframework.boot:spring-boot-starter"
     compileOnly "com.github.ben-manes.caffeine:caffeine"
     compileOnly "org.ehcache:ehcache"

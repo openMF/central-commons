@@ -5,6 +5,6 @@ plugins {
 description = "Mifos Initiative - Commons - Operation - Flow"
 
 dependencies {
-    api project(":mifos-commons-boot-operation-core")
+    api project(":central-commons-boot-operation-core")
     testImplementation "org.junit.jupiter:junit-jupiter-engine"
 }

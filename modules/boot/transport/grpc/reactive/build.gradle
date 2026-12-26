@@ -5,7 +5,7 @@ plugins {
 description = "Mifos Initiative - Commons - Boot - Transfer - GRPC - Reactive"
 
 dependencies {
-    api project(":mifos-commons-boot-transport-grpc-core")
+    api project(":central-commons-boot-transport-grpc-core")
     // TODO: only available in Spring Boot 4.1.x
     // api "org.springframework.boot:spring-boot-starter-grpc-server"
     // TODO: add Salesforce dependencies

@@ -3,7 +3,7 @@
 
 The debug module has listeners that write cache events to the log.
 
-. Add `mifos-commons-boot-debug` to the dependencies.
+. Add `central-commons-boot-debug` to the dependencies.
 . Enable the listener for your cache library:
 +
 [source,yaml]

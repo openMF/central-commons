@@ -10,11 +10,11 @@ You do not need a running application, a database or the usecases.
 
 | `PlantUmlFlowRenderer`
 | PlantUML activity diagram (text)
-| `mifos-commons-boot-operation-renderer-plantuml`
+| `central-commons-boot-operation-renderer-plantuml`
 
 | `KumlFlowRenderer`
 | BPMN process diagram (SVG)
-| `mifos-commons-boot-operation-renderer-kuml`
+| `central-commons-boot-operation-renderer-kuml`
 |===
 
 . Add the module of the renderer (refer to <<how-to-add-libraries>>).
