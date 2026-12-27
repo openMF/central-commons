@@ -5,7 +5,7 @@ plugins {
 description = "Mifos Initiative - Commons - Boot - Persistence - Relational - Core"
 
 dependencies {
-    api project(":mifos-commons-boot-core")
+    api project(":central-commons-boot-core")
     api "org.springframework.boot:spring-boot"
     api "io.github.openfeign.querydsl:querydsl-sql"
 }

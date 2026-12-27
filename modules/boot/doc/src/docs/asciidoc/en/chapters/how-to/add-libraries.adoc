@@ -2,7 +2,7 @@
 = Add the libraries to an application
 
 All modules have the group `org.mifos.commons`.
-The artifact name is the module name, for example `mifos-commons-boot-core`.
+The artifact name is the module name, for example `central-commons-boot-core`.
 <<reference-modules>> gives all modules.
 
 . Select a starter that agrees with your application:
@@ -12,10 +12,10 @@ The artifact name is the module name, for example `mifos-commons-boot-core`.
 | Application | Starter
 
 | Spring MVC and JDBC
-| `mifos-commons-boot-starter-imperative`
+| `central-commons-boot-starter-imperative`
 
 | Spring WebFlux and R2DBC
-| `mifos-commons-boot-starter-reactive`
+| `central-commons-boot-starter-reactive`
 |===
 
 . Add the starter to `build.gradle`:
@@ -23,7 +23,7 @@ The artifact name is the module name, for example `mifos-commons-boot-core`.
 [source,groovy]
 ----
 dependencies {
-    implementation "org.mifos.commons:mifos-commons-boot-starter-imperative:0.1.0-SNAPSHOT"
+    implementation "org.mifos.commons:central-commons-boot-starter-imperative:0.1.0-SNAPSHOT"
 }
 ----
 
@@ -32,7 +32,7 @@ dependencies {
 [source,groovy]
 ----
 dependencies {
-    implementation "org.mifos.commons:mifos-commons-boot-operation-starter:0.1.0-SNAPSHOT"
+    implementation "org.mifos.commons:central-commons-boot-operation-starter:0.1.0-SNAPSHOT"
 }
 ----
 
@@ -41,8 +41,8 @@ dependencies {
 [source,groovy]
 ----
 dependencies {
-    implementation "org.mifos.commons:mifos-commons-boot-operation-renderer-plantuml:0.1.0-SNAPSHOT"
-    implementation "org.mifos.commons:mifos-commons-boot-operation-renderer-kuml:0.1.0-SNAPSHOT"
+    implementation "org.mifos.commons:central-commons-boot-operation-renderer-plantuml:0.1.0-SNAPSHOT"
+    implementation "org.mifos.commons:central-commons-boot-operation-renderer-kuml:0.1.0-SNAPSHOT"
 }
 ----
 

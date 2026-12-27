@@ -5,12 +5,12 @@ plugins {
 description = "Mifos Initiative - Commons - Boot - Starter - Reactive"
 
 dependencies {
-    api project(":mifos-commons-boot-core")
-    api project(":mifos-commons-boot-mapping")
-    api project(":mifos-commons-boot-application")
-    api project(":mifos-commons-boot-testing")
-    api project(":mifos-commons-boot-persistence-relational-reactive")
-    api project(":mifos-commons-boot-transport-rest-reactive")
+    api project(":central-commons-boot-core")
+    api project(":central-commons-boot-mapping")
+    api project(":central-commons-boot-application")
+    api project(":central-commons-boot-testing")
+    api project(":central-commons-boot-persistence-relational-reactive")
+    api project(":central-commons-boot-transport-rest-reactive")
     api "org.springframework.boot:spring-boot-starter"
     api "org.springframework.boot:spring-boot-starter-validation"
 }

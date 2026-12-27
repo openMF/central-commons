@@ -27,11 +27,11 @@ Add these dependencies to `build.gradle`:
 [source,groovy]
 ----
 dependencies {
-    implementation "org.mifos.commons:mifos-commons-boot-operation-starter:0.1.0-SNAPSHOT"
+    implementation "org.mifos.commons:central-commons-boot-operation-starter:0.1.0-SNAPSHOT"
     runtimeOnly "com.h2database:h2"
 
     testImplementation "org.springframework.boot:spring-boot-starter-test"
-    testImplementation "org.mifos.commons:mifos-commons-boot-operation-renderer-plantuml:0.1.0-SNAPSHOT"
+    testImplementation "org.mifos.commons:central-commons-boot-operation-renderer-plantuml:0.1.0-SNAPSHOT"
 }
 ----
 

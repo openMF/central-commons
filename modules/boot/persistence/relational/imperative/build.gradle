@@ -5,7 +5,7 @@ plugins {
 description = "Mifos Initiative - Commons - Boot - Persistence - Relational - Imperative"
 
 dependencies {
-    implementation project(":mifos-commons-boot-persistence-relational-core")
+    implementation project(":central-commons-boot-persistence-relational-core")
     api "org.springframework.boot:spring-boot-starter-data-jdbc"
     api "com.infobip:infobip-spring-data-jdbc-querydsl-boot-starter"
     api "io.github.openfeign.querydsl:querydsl-sql-spatial"

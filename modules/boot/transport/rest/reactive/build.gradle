@@ -5,6 +5,6 @@ plugins {
 description = "Mifos Initiative - Commons - Boot - Transfer - REST - Reactive"
 
 dependencies {
-    api project(":mifos-commons-boot-transport-rest-core")
+    api project(":central-commons-boot-transport-rest-core")
     api "org.springframework.boot:spring-boot-starter-webflux"
 }
