@@ -4,7 +4,7 @@
 #
 
 project:
-  name: "mifos-commons-boot"
+  name: "central-commons"
   version: "0.1.0-SNAPSHOT"
   license: "MPL-2.0"
   inceptionYear: "2026"
